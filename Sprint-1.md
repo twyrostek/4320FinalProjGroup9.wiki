@@ -5,3 +5,8 @@ https://docs.google.com/document/d/1HRGn1eeIReKQsZeWcfwsgtyTP4r7KD-iw2cuXW3THqQ/
 Link to our web application can be found here:
 
 [ec2-52-15-131-121.us-east-2.compute.amazonaws.com](http://ec2-52-15-131-121.us-east-2.compute.amazonaws.com)
+
+Links to individual branches:
+
+Christopher King: https://github.com/twyrostek/4320FinalProjGroup9/tree/cakd47
+Miranda Reese: https://github.com/twyrostek/4320FinalProjGroup9/tree/mxrgz4
