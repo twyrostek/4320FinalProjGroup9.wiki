@@ -8,5 +8,5 @@ Link to our web application can be found here:
 
 Links to individual branches:
 
-Christopher King: https://github.com/twyrostek/4320FinalProjGroup9/tree/cakd47
-Miranda Reese: https://github.com/twyrostek/4320FinalProjGroup9/tree/mxrgz4
+1. Christopher King: https://github.com/twyrostek/4320FinalProjGroup9/tree/cakd47
+2. Miranda Reese: https://github.com/twyrostek/4320FinalProjGroup9/tree/mxrgz4
