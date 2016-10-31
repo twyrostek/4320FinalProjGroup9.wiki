@@ -4,4 +4,4 @@ https://docs.google.com/document/d/1HRGn1eeIReKQsZeWcfwsgtyTP4r7KD-iw2cuXW3THqQ/
 
 Link to our web application can be found here:
 
-[ec2-52-15-131-121.us-east-2.compute.amazonaws.com](ec2-52-15-131-121.us-east-2.compute.amazonaws.com)
+[ec2-52-15-131-121.us-east-2.compute.amazonaws.com](http://ec2-52-15-131-121.us-east-2.compute.amazonaws.com)
