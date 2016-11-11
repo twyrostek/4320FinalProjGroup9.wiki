@@ -8,7 +8,7 @@ https://docs.google.com/document/d/1cejfl_Xu65nuutnwZBbIr5UZ1jbXW-wDemSQPBbkKHs/
 
 Link to our web application can be found here:
 
-[ec2-52-15-131-121.us-east-2.compute.amazonaws.com](http://ec2-52-15-131-121.us-east-2.compute.amazonaws.com)
+[ec2-52-15-52-224.us-east-2.compute.amazonaws.com](http://ec2-52-15-52-224.us-east-2.compute.amazonaws.com)
 
 Links to individual branches:
 
