@@ -1,1 +1,3 @@
+Here is a link to our user documentation:
+
 https://docs.google.com/document/d/1JsC2CQna93wwFu4VRHk6tTe2-hVJKax1JXMhN6FemII/edit?usp=sharing
